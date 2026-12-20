@@ -73,10 +73,6 @@ NOTES
   and for sharing directly with people. Publishing on the
   Google Play Store needs an extra signing step - ask Claude
   when you are ready for that.
-- Downloaded tools are stored in:
-  C:\Users\<you>\AppData\Local\DroidForge
-  Deleting that folder frees the space (the next build will
-  re-download the tools).
 
 IF SOMETHING GOES WRONG
 - Read the green "Progress" box at the bottom - the line
