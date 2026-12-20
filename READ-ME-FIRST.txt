@@ -1,0 +1,86 @@
+=====================================================
+ DroidForge  -  paste code, get an Android app (APK)
+=====================================================
+
+WHAT YOU NEED
+- A Windows 10 or 11 computer (64-bit, which almost all are)
+- Internet connection (for the first build only, it downloads
+  the free official Android tools - about 1 to 2 GB)
+- Around 5 GB of free disk space
+
+HOW TO START (one time)
+1. Copy the whole "DroidForge" folder somewhere easy,
+   for example your Desktop.
+2. Open the folder and double-click:  Start DroidForge.bat
+3. If Windows shows a blue "Windows protected your PC" box:
+   click "More info", then "Run anyway".
+   (That warning appears for any new unsigned program.)
+4. A black window opens first - that is normal. You can
+   minimise it, but do not close it. The DroidForge window
+   appears right after.
+
+DRAG AND DROP (the fast way)
+Drag any of these anywhere onto the DroidForge window and it
+recognizes them by itself and builds the app:
+- a whole Android project folder (Android Studio style, with
+  its .gradle / .kts / .idea / .pro files) - built as-is
+- a .zip of such a project - unpacked and built
+- Kotlin (.kt) or Java (.java) files - the one containing
+  MainActivity becomes the main screen; layout .xml files
+  and .json data files are placed automatically
+- website files (.html .css .js, even a whole site folder)
+- a .gradle / .kts / .pro file, or a sub-folder of a project
+  (like "app" or ".idea") - DroidForge looks in the folders
+  above it, finds the project it belongs to, and builds that
+- a bare "app" module (build.gradle.kts + src, but no project
+  files around it) - DroidForge wraps it in a fresh project
+Notes: a .gradle/.kts file sitting in a folder with no project
+anywhere near it cannot be built on its own (it only describes
+settings) - DroidForge tells you so. google-services.json
+(Firebase) is not supported in quick mode; drop the whole
+project folder for Firebase apps.
+
+HOW TO MAKE AN APP (the paste way)
+1. Type a name for your app.
+2. Pick the kind of code you have:
+   - Website code (HTML/CSS/JavaScript)  <- easiest
+   - Android code (Kotlin)
+   - Android code (Java)
+3. Paste your code in the big box.
+   (An example is already filled in - you can just press
+   BUILD to try it the first time.)
+4. Press "BUILD MY APP".
+5. When it finishes, your .apk file is in the "Output"
+   folder (a window opens showing it).
+
+IMPORTANT ABOUT THE FIRST BUILD
+The very first time you press BUILD, DroidForge downloads
+Java, Gradle and the official Android tools from Google.
+This happens only once and can take 10-15 minutes.
+Every build after that takes about 1-2 minutes.
+
+PUTTING THE APP ON YOUR PHONE
+1. Copy the .apk file from the Output folder to your phone
+   (USB cable, Google Drive, or send it to yourself on
+   WhatsApp or email).
+2. On the phone, tap the file.
+3. If the phone asks, allow "install from unknown sources"
+   for that one app. This is normal for apps that are not
+   from the Play Store.
+
+NOTES
+- These APKs are "debug-signed": perfect for your own phone
+  and for sharing directly with people. Publishing on the
+  Google Play Store needs an extra signing step - ask Claude
+  when you are ready for that.
+- Downloaded tools are stored in:
+  C:\Users\<you>\AppData\Local\DroidForge
+  Deleting that folder frees the space (the next build will
+  re-download the tools).
+
+IF SOMETHING GOES WRONG
+- Read the green "Progress" box at the bottom - the line
+  containing the word "error" usually says exactly what is
+  wrong (most often a typo in the pasted code).
+- If a download fails, check your internet and simply press
+  BUILD again - it continues where it stopped.
